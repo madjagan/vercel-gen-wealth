@@ -1,0 +1,1 @@
+# vercel-gen-wealth
